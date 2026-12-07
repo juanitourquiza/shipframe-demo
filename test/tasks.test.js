@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseTask, completeTask, summary } from '../src/tasks.js';
+import { parseTask, sortTasks, completeTask, summary } from '../src/tasks.js';
 
 test('parses priority and due date', () => {
   assert.deepEqual(parseTask('Buy milk !high @2026-12-10'), {
@@ -10,6 +10,11 @@ test('parses priority and due date', () => {
 
 test('defaults to medium priority', () => {
   assert.equal(parseTask('Read a book').priority, 'medium');
+});
+
+test('sorts tasks by priority from high to low', () => {
+  const tasks = [parseTask('a !low'), parseTask('b !high'), parseTask('c !medium')];
+  assert.deepEqual(sortTasks(tasks).map(task => task.priority), ['high', 'medium', 'low']);
 });
 
 test('completes a task by index', () => {

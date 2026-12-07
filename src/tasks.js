@@ -17,7 +17,7 @@ export function parseTask(input) {
 const ORDER = { high: 0, medium: 1, low: 2 };
 
 export function sortTasks(tasks) {
-  return [...tasks].sort((a, b) => ORDER[b.priority] - ORDER[a.priority]);
+  return [...tasks].sort((a, b) => ORDER[a.priority] - ORDER[b.priority]);
 }
 
 export function completeTask(tasks, index) {
