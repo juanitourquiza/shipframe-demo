@@ -1,6 +1,6 @@
 # shipframe-demo
 
-<p align="center"><a href="https://github.com/juanitourquiza/shipframe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juanitourquiza/shipframe/main/docs/assets/brand/shipframe-lockup-dark.svg"><img src="https://raw.githubusercontent.com/juanitourquiza/shipframe/main/docs/assets/brand/shipframe-lockup.svg" alt="ShipFrame" width="260"></picture></a></p>
+<p align="center"><a href="https://github.com/juanitourquiza/shipframe"><img src="https://raw.githubusercontent.com/juanitourquiza/shipframe/main/docs/assets/brand/shipframe-lockup-universal.svg" alt="ShipFrame" width="260"></a></p>
 
 A tiny task-list CLI for trying [ShipFrame](https://github.com/juanitourquiza/shipframe) on real issues: plan → failing test → fix → independent review → PR with evidence.
 
